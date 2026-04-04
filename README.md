@@ -14,11 +14,13 @@
 ---
 
 ### 🚀 About Me
+
 - 🔭 I’m currently working on enhancing my full-stack development skills.
 - 🌱 I’m currently learning specialized cloud architectures and AI integrations.
 - ⚡ Fun fact: I love exploring new tech stacks and building efficient solutions.
 
 ### 🛠 Tech Stack
+
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -32,6 +34,7 @@
 </p>
 
 ### 📊 Activity
+
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=DaminduDeSilva&theme=tokyonight" alt="GitHub Streak" />
 </p>
