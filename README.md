@@ -16,25 +16,21 @@
 
 ### 🛠 Tech Stack
 
-<p align="center">
+<div align="center">
   <img src="https://skillicons.dev/icons?i=python,java,cpp,spring,js,react,docker,kubernetes,linux,git,mongodb,mysql,aws,azure" />
-</p>
+</div>
 
 ---
 
 ### 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DaminduDeSilva&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaminduDeSilva&layout=compact&theme=tokyonight&hide=tcl" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DaminduDeSilva&theme=tokyonight" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=DaminduDeSilva&show_icons=true&theme=tokyonight&hide_border=true" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaminduDeSilva&layout=compact&theme=tokyonight&hide_border=true&hide=tcl" />
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DaminduDeSilva&theme=tokyonight&hide_border=true" />
+</div>
 
 ---
 
