@@ -25,11 +25,11 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DaminduDeSilva&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.azurewebsites.net/api?username=DaminduDeSilva&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaminduDeSilva&layout=compact&theme=tokyonight&hide_border=true&hide=tcl" />
+  <img src="https://github-readme-stats.azurewebsites.net/api/top-langs/?username=DaminduDeSilva&layout=compact&theme=tokyonight&hide=tcl" alt="Top Languages" />
   <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DaminduDeSilva&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=DaminduDeSilva&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
 ---
