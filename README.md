@@ -1,7 +1,9 @@
 <h1 align="center">Hi there, I'm <a href="https://github.com/DaminduDeSilva">Damindu De Silva</a> <img src="https://media.giphy.com/media/hvRJCLzz8CZT2/giphy.gif" width="30px"></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=3776AB&center=true&vCenter=true&width=435&lines=Software+Engineer;Python+%26+Java+Expert;Cloud+Native+Developer;Problem+Solver" alt="Typing SVG" />
+  <a href="https://github.com/DaminduDeSilva">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=3776AB&center=true&vCenter=true&width=435&lines=Software+Engineer;Python+%26+Java+Expert;Cloud+Native+Developer;Problem+Solver" alt="Typing SVG" />
+  </a>
 </p>
 
 ---
@@ -17,21 +19,22 @@
 ### 🛠 Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,spring,js,react,docker,kubernetes,linux,git,mongodb,mysql,aws,azure" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,java,cpp,spring,js,react,docker,kubernetes,linux,git,mongodb,mysql,aws,azure" />
+  </a>
 </div>
 
 ---
 
 ### 📊 GitHub Analytics
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=DaminduDeSilva&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaminduDeSilva&layout=compact&theme=tokyonight&hide_border=true&hide=tcl" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=DaminduDeSilva&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=DaminduDeSilva&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaminduDeSilva&layout=compact&theme=tokyonight&hide=tcl" alt="Top Languages" />
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DaminduDeSilva&theme=tokyonight" alt="GitHub Streak" />
+</div>
 
 ---
 
