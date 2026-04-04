@@ -4,10 +4,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=3776AB&center=true&vCenter=true&width=435&lines=Software+Engineer;Python+%26+Java+Expert;Cloud+Native+Developer;Problem+Solver" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DaminduDeSilva&theme=tokyonight" />
-</p>
-
 ---
 
 ### 🚀 About Me
