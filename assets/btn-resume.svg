@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="40" viewBox="0 0 128 40">
-  <rect x="0.75" y="0.75" width="126.5" height="38.5" rx="19.25" fill="#340b26" stroke="#E95420" stroke-opacity="0.55" stroke-width="1.5"/>
-  <path d="M31 14h6l3 3v9h-9V14z" stroke="#ffb59a" stroke-width="1.4" fill="none"/>
-  <text x="73" y="25" font-family="Ubuntu, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#ffffff" text-anchor="middle">Resume</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="38" viewBox="0 0 124 38">
+  <rect x="0.5" y="0.5" width="123" height="37" rx="18.5" fill="#1a131b" stroke="#352635" stroke-width="1"/>
+  <path d="M29 13h6l3 3v9h-9V13z" stroke="#ffb59a" stroke-width="1.35" fill="none"/>
+  <text x="71" y="24" font-family="Ubuntu, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#f5eff2" text-anchor="middle">Resume</text>
 </svg>

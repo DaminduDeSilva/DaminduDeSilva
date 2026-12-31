@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Damindu De Silva — Final-year Computer Science &amp; Engineering student" />
+  <img src="./assets/hero.svg?v=3" width="100%" alt="Damindu De Silva — Final-year Computer Science &amp; Engineering student" />
 </p>
 
 <p align="center">
-  <a href="https://damindu.work"><img src="./assets/btn-site.svg" alt="damindu.work" /></a>
+  <a href="https://damindu.work"><img src="./assets/btn-site.svg?v=3" alt="damindu.work" /></a>
   &nbsp;
-  <a href="https://www.damindu.work/resume.pdf"><img src="./assets/btn-resume.svg" alt="Resume" /></a>
+  <a href="https://www.damindu.work/resume.pdf"><img src="./assets/btn-resume.svg?v=3" alt="Resume" /></a>
   &nbsp;
-  <a href="https://github.com/DaminduDeSilva"><img src="./assets/btn-github.svg" alt="GitHub" /></a>
+  <a href="https://github.com/DaminduDeSilva"><img src="./assets/btn-github.svg?v=3" alt="GitHub" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/damindu-de-silva-3110142b1/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/damindu-de-silva-3110142b1/"><img src="./assets/btn-linkedin.svg?v=3" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/body.svg" width="100%" alt="About Damindu De Silva — Experience, Selected Work &amp; Awards" />
+  <img src="./assets/body.svg?v=3" width="100%" alt="About Damindu De Silva — Experience, Selected Work &amp; Awards" />
 </p>
 
 ---
@@ -21,13 +21,13 @@
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,python,c,rust,java,spring,nodejs,react,docker,kubernetes,githubactions,git,postgres,aws,azure" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=linux,python,c,rust,java,spring,nodejs,react,docker,kubernetes,githubactions,git,postgres,aws,azure&theme=dark" alt="Tech Stack" />
 </p>
 
 ### GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=DaminduDeSilva&background=340b26&border=5c2015&stroke=E95420&ring=E95420&fire=ffb59a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffb59a&sideLabels=ffb59a&dates=e4ddd8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=DaminduDeSilva&background=1a131b&border=352635&stroke=352635&ring=E95420&fire=E95420&currStreakNum=f5eff2&sideNums=f5eff2&currStreakLabel=ffb59a&sideLabels=c8bcc4&dates=93838e&border_radius=14" alt="GitHub Streak" />
 </p>
 
 <p align="center">

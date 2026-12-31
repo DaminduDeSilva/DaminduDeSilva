@@ -1,47 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="252" viewBox="0 0 1040 252" role="img" aria-label="Damindu De Silva">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="248" viewBox="0 0 1040 248" role="img" aria-label="Damindu De Silva">
   <defs>
     <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#4f143b"/>
-      <stop offset="52%" stop-color="#340b26"/>
-      <stop offset="100%" stop-color="#5c2015"/>
+      <stop offset="0%" stop-color="#2c1026"/>
+      <stop offset="52%" stop-color="#1a131b"/>
+      <stop offset="100%" stop-color="#2b1714"/>
     </linearGradient>
-    <radialGradient id="heroSpot" cx="50%" cy="50%" r="54%">
-      <stop offset="0%" stop-color="#E95420" stop-opacity="0.26"/>
-      <stop offset="60%" stop-color="#E95420" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#E95420" stop-opacity="0"/>
+    <radialGradient id="heroSpot" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#E95420" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#4f143b" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1a131b" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="heroDots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.045"/>
+    <pattern id="heroDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.04"/>
     </pattern>
     <clipPath id="heroClip">
-      <rect x="0" y="0" width="1040" height="252" rx="16"/>
+      <rect x="0" y="0" width="1040" height="248" rx="14"/>
     </clipPath>
     <style>
       .t { font-family: Ubuntu, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     </style>
   </defs>
   <g clip-path="url(#heroClip)">
-    <rect width="1040" height="252" fill="url(#heroGrad)"/>
-    <rect width="1040" height="252" fill="url(#heroDots)"/>
-    <circle cx="520" cy="126" r="420" fill="url(#heroSpot)">
-      <animate attributeName="cx" values="420;620;420" dur="14s" repeatCount="indefinite"/>
+    <rect width="1040" height="248" fill="url(#heroGrad)"/>
+    <rect width="1040" height="248" fill="url(#heroDots)"/>
+    <circle cx="520" cy="120" r="460" fill="url(#heroSpot)">
+      <animate attributeName="cx" values="400;640;400" dur="14s" repeatCount="indefinite"/>
     </circle>
 
     <g class="t" text-anchor="middle">
-      <text x="520" y="76" font-size="14" font-weight="500" fill="#ffb59a">
+      <text x="520" y="74" font-size="14" font-weight="500" fill="#ffb59a">
         Final-year Computer Science &amp; Engineering student
       </text>
-      <text x="520" y="136" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="-1">
+      <text x="520" y="132" font-size="52" font-weight="700" fill="#f5eff2" letter-spacing="-1">
         Damindu De Silva
       </text>
-      <text x="520" y="176" font-size="17" font-weight="400" fill="#ffffff" fill-opacity="0.82">
+      <text x="520" y="172" font-size="16.5" font-weight="400" fill="#c8bcc4">
         Building secure infrastructure and DevOps pipelines while
       </text>
-      <text x="520" y="202" font-size="17" font-weight="400" fill="#ffffff" fill-opacity="0.82">
+      <text x="520" y="196" font-size="16.5" font-weight="400" fill="#c8bcc4">
         researching intent-aware controls for AI agent actions.
       </text>
     </g>
 
-    <rect x="0.5" y="0.5" width="1039" height="251" rx="15.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="0.5" y="0.5" width="1039" height="247" rx="13.5" fill="none" stroke="#352635" stroke-width="1"/>
   </g>
 </svg>
