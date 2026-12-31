@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/body.svg?v=3" width="100%" alt="About Damindu De Silva — Experience, Selected Work &amp; Awards" />
+  <img src="./assets/body.svg?v=4" width="100%" alt="About Damindu De Silva — Experience, Selected Work &amp; Awards" />
 </p>
 
 ---
