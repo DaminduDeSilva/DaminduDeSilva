@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=3" width="100%" alt="Damindu De Silva — Final-year Computer Science &amp; Engineering student" />
+  <img src="./assets/hero.svg?v=5" width="100%" alt="Damindu De Silva — Cybersecurity, DevOps &amp; Systems Engineering" />
 </p>
 
 <p align="center">
