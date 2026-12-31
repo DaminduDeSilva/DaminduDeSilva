@@ -1,39 +1,35 @@
-<h1 align="center">Hi there, I'm <a href="https://github.com/DaminduDeSilva">Damindu De Silva</a> <img src="https://media.giphy.com/media/hvRJCLzz8CZT2/giphy.gif" width="30px"></h1>
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Damindu De Silva — Final-year Computer Science &amp; Engineering student" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=3776AB&center=true&vCenter=true&width=435&lines=Software+Engineer;Python+%26+Java+Expert;Cloud+Native+Developer;Problem+Solver" alt="Typing SVG" />
+  <a href="https://damindu.work"><img src="./assets/btn-site.svg" alt="damindu.work" /></a>
+  &nbsp;
+  <a href="https://www.damindu.work/resume.pdf"><img src="./assets/btn-resume.svg" alt="Resume" /></a>
+  &nbsp;
+  <a href="https://github.com/DaminduDeSilva"><img src="./assets/btn-github.svg" alt="GitHub" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/damindu-de-silva-3110142b1/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/body.svg" width="100%" alt="About Damindu De Silva — Experience, Selected Work &amp; Awards" />
 </p>
 
 ---
 
-### 🚀 About Me
-- 🔭 **I’m currently working on** scalable backend architectures and AI-driven automation.
-- 🌱 **I’m currently learning** Deep Learning and advanced Kubernetes orchestration.
-- 💬 **Ask me about** Python, Java, Spring Boot, or anything related to Backend Development.
-- ⚡ **Fun fact** I love debugging until the code finally gives up and works!
-
----
-
-### 🛠 Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,spring,js,react,docker,kubernetes,linux,git,mongodb,mysql,aws,azure" />
-</div>
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=DaminduDeSilva&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=DaminduDeSilva&layout=compact&theme=tokyonight&hide=tcl" alt="Top Languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=DaminduDeSilva&theme=tokyonight" alt="GitHub Streak" />
-</div>
-
----
+### Tech Stack
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=3776AB&height=100&section=footer" />
+  <img src="https://skillicons.dev/icons?i=linux,python,c,rust,java,spring,nodejs,react,docker,kubernetes,githubactions,git,postgres,aws,azure" alt="Tech Stack" />
+</p>
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DaminduDeSilva&background=340b26&border=5c2015&stroke=E95420&ring=E95420&fire=ffb59a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffb59a&sideLabels=ffb59a&dates=e4ddd8" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <sub>Kuliyapitiya, Sri Lanka · <a href="mailto:damindu.22@cse.mrt.ac.lk">damindu.22@cse.mrt.ac.lk</a> · <a href="https://damindu.work">damindu.work</a></sub>
 </p>
